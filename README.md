@@ -20,8 +20,8 @@ n8n-nodes-ollama-langfuse/
 ├── docker-compose.yml        # Main app (n8n + custom nodes)
 ├── Dockerfile                # Optional build file for n8n
 ├── Langfuse/docker-compose.yml  # Langfuse tracing backend
-├── n8n-custom/custom/        # Custom node code
-│   ├── nodes/                # Custom node logic (LmChatOllama, handler)
+├── n8n-custom/custom/        # Custom nodes code
+│   ├── nodes/                # Custom nodes logic(Ollama/LmChatOllama, Ollama/handler)
 │   ├── credentials/          # Custom credential definitions
 │   ├── dist/                 # Compiled JS and flattened icons
 │   ├── gulpfile.js           # Icon processor
